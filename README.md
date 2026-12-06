@@ -1,17 +1,5 @@
-# Kalkulator Kurs USD / IDR
+# USD/IDR Exchange Rate Calculator
 
-Aplikasi komparasi kurs valas (USD ke IDR) untuk menghitung selisih nilai, estimasi laba/rugi, margin per dollar, serta simulasi target jual dan break-even.
+Compare two exchange rates for a USD amount and see the difference in Indonesian rupiah, both in total and per dollar. A target-profit tool estimates the selling rate needed to reach a chosen result. Saved scenarios stay in browser storage.
 
-## Fitur
-- Komparasi Kurs A vs Kurs B dengan kalkulasi live real-time
-- Kalkulasi selisih nominal (IDR), selisih per USD, dan persentase depresiasi/apresiasi
-- Tombol swap / tukar posisi Kurs A & B
-- Preset cepat nominal USD
-- Referensi kurs pasar langsung via open exchange API
-- Simulasi target kurs jual berdasarkan laba bersih yang diinginkan
-- Perhitungan biaya transaksi / spread per dollar
-- Penyimpanan riwayat skenario lokal di browser
-- Salin ringkasan teks untuk pencatatan/berbagi
-
-## Deploy
-Dihosting di platform Farovel pada domain `https://kurs.sangkolo.my.id`.
+Open [`index.html`](index.html) in a browser. An external feed can supply a reference rate when available, but you can enter both rates manually. The calculator does not include transaction fees or execute trades.
